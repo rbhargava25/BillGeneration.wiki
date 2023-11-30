@@ -19,25 +19,29 @@ Welcome to the Bill Generation project! This wiki serves as comprehensive docume
 
 ### Introduction
 
-Briefly describe the purpose and functionality of the Bill Generation project. Include information about the motivation behind the project and its key features.
+I've come across websites that charge fees for bill generation, even though it's a daily necessity. With this utility, you can generate bills free of charge, making it a convenient and cost-effective solution for your billing needs.
 
 ### Getting Started
 
 ### Prerequisites
 
-List the prerequisites that users need to have installed on their machines before using the Bill Generation script. This might include Python, specific libraries, or any other dependencies.
+* Python
+* Google Chrome
+* wkhtmltopdf (optional for PDF conversion)
 
 ### Installation
 
-Provide step-by-step instructions for installing the Bill Generation script. Include any specific configuration steps if needed.
+Clone the repository:
+
+git clone https://github.com/rbhargava25/BillGeneration.git
 
 ### Usage
 
-Explain how users can utilize the Bill Generation script for generating bills. Provide examples and usage scenarios.
+Users can open "Data" folder under which a xls file is there. Enter your required details and then click on BillGenerator.bat which will generate the bills.
 
 ### Generating Bills
 
-Include detailed instructions on how to generate bills using the script. Cover any parameters or options users can customize.
+Your bills are click away
 
 ### Customizing Templates
 
